@@ -12,6 +12,14 @@ Finora is a Flutter portfolio application for recording income and expenses, mon
 - Light and dark themes
 - Local transaction and budget persistence using SharedPreferences
 
+## App screenshots
+
+Captured from the Android emulator, showing the initial app state with no recorded transactions.
+
+| Dashboard | Spending Insights | Dark Mode |
+|:---:|:---:|:---:|
+| <img src="screenshots/dashboard.webp" alt="Finora dashboard" width="220"> | <img src="screenshots/spending-insights.webp" alt="Finora spending insights" width="220"> | <img src="screenshots/dark-mode.webp" alt="Finora dark mode" width="220"> |
+
 ## Technology
 
 | Layer | Technology |
@@ -55,6 +63,7 @@ pubspec.yaml            Package dependencies
 FIREBASE.md             Optional future integration notes
 DART_BASICS.md          Learning notes
 ROADMAP.md              Further development roadmap
+screenshots/            Android emulator screenshots
 ```
 
 ## Limitations and future improvements
