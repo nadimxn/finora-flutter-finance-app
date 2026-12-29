@@ -1,4 +1,4 @@
-# Finora — Personal Finance Tracker
+# Finora - Personal Finance Tracker
 
 Finora is a Flutter portfolio application for recording income and expenses, monitoring a monthly budget, and exploring spending by category. It uses a Material 3 interface, Malaysian ringgit (MYR), and on-device persistence.
 
