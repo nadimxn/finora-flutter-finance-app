@@ -2,6 +2,12 @@
 
 Finora is a Flutter portfolio application for recording income and expenses, monitoring a monthly budget, and exploring spending by category. It uses a Material 3 interface, Malaysian ringgit (MYR), and on-device persistence.
 
+## Download the Android app
+
+[Download Finora v1.0.0 APK (47.4 MB)](https://github.com/nadimxn/finora-flutter-finance-app/releases/download/v1.0.0/app-release.apk) · [Release notes and SHA-256](https://github.com/nadimxn/finora-flutter-finance-app/releases/tag/v1.0.0)
+
+The APK is a portfolio/demo pre-release; production signing and independent installation testing are not yet complete.
+
 ## Features
 
 - Dashboard with total balance, income, expenses, and recent activity
