@@ -1,0 +1,25 @@
+.dart_tool/
+build/
+.flutter-plugins-dependencies
+.idea/
+.env
+*.jks
+key.properties
+
+# Local machine and generated files
+*.iml
+.DS_Store
+Thumbs.db
+android/local.properties
+android/.gradle/
+android/.kotlin/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+*.keystore
+*.p12
+*.mobileprovision
+.env.*
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
