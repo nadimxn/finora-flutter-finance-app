@@ -74,6 +74,6 @@ screenshots/            Android emulator screenshots
 
 ## Limitations and future improvements
 
-This is an educational, AI-assisted portfolio application, not a banking product or financial advisor. Financial records are stored locally using SharedPreferences, which is not encrypted financial storage. Do not store sensitive financial details. There is no bank connection, account authentication or cloud synchronization. Firebase integration is a future enhancement; it is not currently implemented.
+This is an educational portfolio application, not a banking product or financial advisor. Financial records are stored locally using SharedPreferences, which is not encrypted financial storage. Do not store sensitive financial details. There is no bank connection, account authentication or cloud synchronization. Firebase integration is a future enhancement; it is not currently implemented.
 
 Potential next steps: encrypted persistence, transaction editing, date filters, automated tests, accessible UI improvements, and optional authenticated Firebase storage. A production release would also require a unique application ID, release signing and platform-specific testing.
